@@ -17,10 +17,11 @@ I'm a passionate **Software Engineer** with experience in **HTML and CSS**. I lo
 ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
 
-## Get in Touch 📬
+## 🌐 Find Me Online  
 
-- **https://sites.google.com/view/maudleenimonirioma**
-- **https://www.linkedin.com/in/maudleen-imonirioma/**
-- **https://x.com/MaudleenTech**
+[![Website](https://img.shields.io/badge/Website-Visit-34a853?logo=google-chrome&logoColor=white)](https://sites.google.com/view/maudleenimonirioma)  
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/maudleen-imonirioma)  
+[![Twitter](https://img.shields.io/badge/Twitter-Follow-1DA1F2?logo=twitter&logoColor=white)](https://x.com/MaudleenTech)  
+
 
 
